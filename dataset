@@ -1,0 +1,20 @@
+print("================================")
+print("AI-Based Diabetic Eye Disease Detection")
+print("================================")
+
+print("1. Upload Eye Image")
+print("2. Detect Eye Disease")
+print("3. Exit")
+
+choice = input("Enter your choice: ")
+
+if choice == "1":
+    print("Image upload feature coming soon!")
+
+elif choice == "2":
+    print("AI disease detection coming soon!")
+
+elif choice == "3":
+    print("Thank you!")
+else:
+    print("Invalid choice!")
