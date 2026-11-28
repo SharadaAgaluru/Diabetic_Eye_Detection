@@ -26,3 +26,45 @@ if uploaded_file is not None:
         confidence = np.max(prediction) * 100
         st.success(f"Prediction: {predicted_class}")
         st.write(f"Confidence: {confidence:.2f}%")
+
+        st.set_page_config(
+    page_title="Diabetic Eye Disease Detection",
+    page_icon="👁️",
+    layout="centered"
+)
+
+st.title("👁️ Diabetic Eye Disease Detection")
+
+st.subheader("AI-Based Retinal Image Analysis")
+
+st.write(
+    "Upload a retinal eye image to get an AI-based prediction."
+)
+
+st.info("This project is for educational purposes only.")
+
+st.subheader("About Our Project")
+
+st.write("""
+This project uses Artificial Intelligence
+and Machine Learning to analyse retinal images
+and predict diabetic retinopathy categories.
+
+It is designed as an educational project
+to demonstrate AI-based image classification.
+""")
+
+st.warning(
+    "This prediction is not a medical diagnosis. "
+    "Please consult an eye specialist for medical advice."
+)
+
+st.subheader("Key Features")
+
+st.markdown("""
+- Upload retinal eye images.
+- Analyse images using an AI model.
+- Predict diabetic retinopathy categories.
+- Display prediction confidence.
+- Provide quick results.
+""")
