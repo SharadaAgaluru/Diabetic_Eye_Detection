@@ -4,7 +4,7 @@ from PIL import Image
 from tensorflow.keras.models import load_model
 
 st.title("Eye Disease Detection")
-st.write("Upload an eye image to detect Diabetic Retinopathy")
+st.write("Upload a clear retinal eye image to check for signs of diabetic retinopathy.")
 
 model = load_model("model/dr_model.h5")
 
@@ -68,3 +68,34 @@ st.markdown("""
 - Display prediction confidence.
 - Provide quick results.
 """)
+
+st.set_page_config(
+    page_title="Diabetic Eye Detection",
+    page_icon="👁️",
+    layout="centered"
+)
+
+st.markdown("""
+<style>
+.stApp {
+    background-color: #f0f8ff;
+}
+
+h1 {
+    color: #123b56;
+    text-align: center;
+}
+
+h2, h3 {
+    color: #1c5675;
+}
+
+.stButton>button {
+    background-color: #0077b6;
+    color: white;
+    border-radius: 10px;
+    height: 50px;p
+    width: 100%;
+}
+</style>
+""", unsafe_allow_html=True)
